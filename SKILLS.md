@@ -1,0 +1,90 @@
+# Pinned developer skills
+
+Initialize with `git submodule update --init --depth 1` and run `python3 tools/check_skills.py`. Git must support symlinks. The index links directly to upstream for clients without symlinks. Only read the relevant instructions. Review scripts before running them.
+
+## [margelo/react-native-skills](https://github.com/margelo/react-native-skills/tree/d774c5108c38ecf33dd9ecef5c55ee699ce268d0)
+
+- [api-design](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/api-design/SKILL.md)
+- [build-nitro-modules](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/build-nitro-modules/SKILL.md)
+- [cpp](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/cpp/SKILL.md)
+- [kotlin](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/kotlin/SKILL.md)
+- [react-native-mmkv](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/react-native-mmkv/SKILL.md)
+- [nitro-fetch](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/react-native-nitro-fetch/SKILL.md)
+- [react-native-nitro-sqlite](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/react-native-nitro-sqlite/SKILL.md)
+- [react-native-vision-camera](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/react-native-vision-camera/SKILL.md)
+- [react-native-vision-camera-realtime](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/react-native-vision-camera-realtime/SKILL.md)
+- [swift](https://github.com/margelo/react-native-skills/blob/d774c5108c38ecf33dd9ecef5c55ee699ce268d0/skills/swift/SKILL.md)
+
+## [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills/tree/59e9d17446a248b21d86f078fcd0bd2d36db1ca4)
+
+- [agent-device](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/plugins/vendored/.agents/skills/agent-device/SKILL.md)
+- [dogfood](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/plugins/vendored/.agents/skills/dogfood/SKILL.md)
+- [react-native-testing](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/plugins/vendored/.agents/skills/react-native-testing/SKILL.md)
+- [assess-react-native-migration](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/assess-react-native-migration/SKILL.md)
+- [create-react-native-library](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/create-react-native-library/SKILL.md)
+- [github-actions](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/github-actions/SKILL.md)
+- [callstackincubator-react-native-best-practices](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/react-native-best-practices/SKILL.md)
+- [react-native-brownfield-migration](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/react-native-brownfield-migration/SKILL.md)
+- [react-native-tv-best-practices](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/react-native-tv-best-practices/SKILL.md)
+- [react-navigation](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/react-navigation/SKILL.md)
+- [upgrading-react-native](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/upgrading-react-native/SKILL.md)
+- [writing-user-docs](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/writing-user-docs/SKILL.md)
+
+## [software-mansion-labs/skills](https://github.com/software-mansion-labs/skills/tree/c957b4e0874ec9b907911478a0d44508e12e6787)
+
+- [expo-horizon](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/expo-horizon/SKILL.md)
+- [fishjam](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/fishjam/SKILL.md)
+- [moq-kit](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/moq-kit/SKILL.md)
+- [pulsar-haptics](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/pulsar-haptics/SKILL.md)
+- [radon-mcp](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/radon-mcp/SKILL.md)
+- [software-mansion-labs-react-native-best-practices](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/react-native-best-practices/SKILL.md)
+- [react-native-executorch](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/react-native-executorch/SKILL.md)
+- [react-native-moq](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/react-native-moq/SKILL.md)
+- [rnrepo](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/rnrepo/SKILL.md)
+- [typegpu](https://github.com/software-mansion-labs/skills/blob/c957b4e0874ec9b907911478a0d44508e12e6787/skills/typegpu/SKILL.md)
+
+## [expo/skills](https://github.com/expo/skills/tree/759923e0f388dbdab41d014a47fbf87a74bf6621)
+
+- [eas-app-stores](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-app-stores/SKILL.md)
+- [eas-hosting](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-hosting/SKILL.md)
+- [eas-observe](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-observe/SKILL.md)
+- [eas-simulator](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-simulator/SKILL.md)
+- [eas-update](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-update/SKILL.md)
+- [eas-update-insights](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-update-insights/SKILL.md)
+- [eas-workflows](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-workflows/SKILL.md)
+- [expo-animation](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-animation/SKILL.md)
+- [expo-app-clip](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-app-clip/SKILL.md)
+- [expo-brownfield](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-brownfield/SKILL.md)
+- [expo-data-fetching](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-data-fetching/SKILL.md)
+- [expo-design-system](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-design-system/SKILL.md)
+- [expo-dev-client](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-dev-client/SKILL.md)
+- [expo-dom](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-dom/SKILL.md)
+- [expo-examples](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-examples/SKILL.md)
+- [expo-module](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-module/SKILL.md)
+- [expo-native-ui](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-native-ui/SKILL.md)
+- [expo-overview](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-overview/SKILL.md)
+- [expo-project-structure](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-project-structure/SKILL.md)
+- [expo-router](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-router/SKILL.md)
+- [expo-ui](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-ui/SKILL.md)
+- [expo-upgrade](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-upgrade/SKILL.md)
+- [expo-web-to-native](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-web-to-native/SKILL.md)
+- [expo-mascot](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo-experiments/skills/expo-mascot/SKILL.md)
+- [expo-migrate-module](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo-experiments/skills/expo-migrate-module/SKILL.md)
+
+## [qnx/qnx-agent-skills](https://github.com/qnx/qnx-agent-skills/tree/52b43f8b6178a9c564cbcdd702c82d90e3fbde42)
+
+- [alpine-qnx-porting](https://github.com/qnx/qnx-agent-skills/blob/52b43f8b6178a9c564cbcdd702c82d90e3fbde42/skills/alpine-qnx-porting/SKILL.md)
+- [aports-patch-creation](https://github.com/qnx/qnx-agent-skills/blob/52b43f8b6178a9c564cbcdd702c82d90e3fbde42/skills/aports-patch-creation/SKILL.md)
+- [qnx-apk-packaging](https://github.com/qnx/qnx-agent-skills/blob/52b43f8b6178a9c564cbcdd702c82d90e3fbde42/skills/qnx-apk-packaging/SKILL.md)
+- [qnx-platform-facts](https://github.com/qnx/qnx-agent-skills/blob/52b43f8b6178a9c564cbcdd702c82d90e3fbde42/skills/qnx-platform-facts/SKILL.md)
+- [qnx-port-reporting](https://github.com/qnx/qnx-agent-skills/blob/52b43f8b6178a9c564cbcdd702c82d90e3fbde42/skills/qnx-port-reporting/SKILL.md)
+- [qnx-porting](https://github.com/qnx/qnx-agent-skills/blob/52b43f8b6178a9c564cbcdd702c82d90e3fbde42/skills/qnx-porting/SKILL.md)
+- [skill-authoring](https://github.com/qnx/qnx-agent-skills/blob/52b43f8b6178a9c564cbcdd702c82d90e3fbde42/skills/skill-authoring/SKILL.md)
+
+## [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop/tree/000650b156983f5159695b441477f4e63b25dc85)
+
+- [no-ai-slop](https://github.com/petergyang/no-ai-slop/blob/000650b156983f5159695b441477f4e63b25dc85/skills/no-ai-slop/SKILL.md)
+
+## [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97)
+
+- [vercel-react-native-skills](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-native-skills/SKILL.md)

@@ -1,0 +1,770 @@
+﻿Source,Repository or build entry,Link,Archive status,Review depth,Triage
+GitHub,blackberry/pe_tree,https://github.com/blackberry/pe_tree,Archived,Catalog only,No name match
+GitHub,blackberry/Alice,https://github.com/blackberry/Alice,Archived,Catalog only,No name match
+GitHub,blackberry/bbUI.js,https://github.com/blackberry/bbUI.js,Archived,Catalog only,No name match
+GitHub,blackberry/WebWorks,https://github.com/blackberry/WebWorks,Archived,Catalog only,No name match
+GitHub,blackberry/Ripple-UI,https://github.com/blackberry/Ripple-UI,Archived,Catalog only,No name match
+GitHub,blackberry/Boost,https://github.com/blackberry/Boost,Archived,Catalog only,No name match
+GitHub,blackberry/BB10-WebWorks-Samples,https://github.com/blackberry/BB10-WebWorks-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/Cascades-Community-Samples,https://github.com/blackberry/Cascades-Community-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/NDK-Samples,https://github.com/blackberry/NDK-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/WebWorks-Samples,https://github.com/blackberry/WebWorks-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/WebWorks-Community-APIs,https://github.com/blackberry/WebWorks-Community-APIs,Archived,Catalog only,No name match
+GitHub,blackberry/Samples-for-Java,https://github.com/blackberry/Samples-for-Java,Archived,Catalog only,No name match
+GitHub,blackberry/threat-research-and-intelligence,https://github.com/blackberry/threat-research-and-intelligence,Archived,Catalog only,No name match
+GitHub,blackberry/Falco-bypasses,https://github.com/blackberry/Falco-bypasses,Archived,Catalog only,No name match
+GitHub,blackberry/SDL,https://github.com/blackberry/SDL,Archived,Catalog only,No name match
+GitHub,blackberry/Cascades-Samples,https://github.com/blackberry/Cascades-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/jQueryMobile-BB10-Theme,https://github.com/blackberry/jQueryMobile-BB10-Theme,Archived,Catalog only,No name match
+GitHub,blackberry/Qt,https://github.com/blackberry/Qt,Archived,Catalog only,No name match
+GitHub,blackberry/Krackle,https://github.com/blackberry/Krackle,Archived,Catalog only,No name match
+GitHub,blackberry/WebWorks-TabletOS,https://github.com/blackberry/WebWorks-TabletOS,Archived,Catalog only,No name match
+GitHub,blackberry/NME,https://github.com/blackberry/NME,Archived,Catalog only,No name match
+GitHub,blackberry/WebWorks-API-Docs,https://github.com/blackberry/WebWorks-API-Docs,Archived,Catalog only,No name match
+GitHub,blackberry/DosBox,https://github.com/blackberry/DosBox,Archived,Catalog only,No name match
+GitHub,blackberry/BB10-WebWorks-Framework,https://github.com/blackberry/BB10-WebWorks-Framework,Archived,Catalog only,No name match
+GitHub,blackberry/WebGL-Samples,https://github.com/blackberry/WebGL-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/JDE-Samples,https://github.com/blackberry/JDE-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/blackberry.github.com,https://github.com/blackberry/blackberry.github.com,Archived,Catalog only,No name match
+GitHub,blackberry/BB10-WebWorks-Community-Samples,https://github.com/blackberry/BB10-WebWorks-Community-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/OpenAL,https://github.com/blackberry/OpenAL,Archived,Catalog only,No name match
+GitHub,blackberry/KaBoom,https://github.com/blackberry/KaBoom,Archived,Catalog only,No name match
+GitHub,blackberry/OpenGLES-Samples,https://github.com/blackberry/OpenGLES-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/jwt-editor,https://github.com/blackberry/jwt-editor,Archived,Catalog only,No name match
+GitHub,blackberry/android-linux-kernel,https://github.com/blackberry/android-linux-kernel,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Dynamics-Android-Samples,https://github.com/blackberry/BlackBerry-Dynamics-Android-Samples,Unarchived,Readme excerpt or file,Enterprise
+GitHub,blackberry/BlackBerry-Dynamics-iOS-Samples,https://github.com/blackberry/BlackBerry-Dynamics-iOS-Samples,Unarchived,Readme excerpt or file,Enterprise
+GitHub,blackberry/ALF,https://github.com/blackberry/ALF,Archived,Catalog only,No name match
+GitHub,blackberry/jQueryMobile-Samples,https://github.com/blackberry/jQueryMobile-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/Ripple-Framework,https://github.com/blackberry/Ripple-Framework,Archived,Catalog only,No name match
+GitHub,blackberry/BB10-Webworks-Packager,https://github.com/blackberry/BB10-Webworks-Packager,Archived,Catalog only,No name match
+GitHub,blackberry/Wesnoth,https://github.com/blackberry/Wesnoth,Archived,Catalog only,No name match
+GitHub,blackberry/WebWorks-Community-Samples,https://github.com/blackberry/WebWorks-Community-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/bb-cascades-oauth,https://github.com/blackberry/bb-cascades-oauth,Archived,Catalog only,Security or build
+GitHub,blackberry/Eclipse-JDE,https://github.com/blackberry/Eclipse-JDE,Archived,Catalog only,No name match
+GitHub,blackberry/Erlang-OTP,https://github.com/blackberry/Erlang-OTP,Archived,Catalog only,No name match
+GitHub,blackberry/Skia,https://github.com/blackberry/Skia,Archived,Catalog only,No name match
+GitHub,blackberry/Quake3,https://github.com/blackberry/Quake3,Archived,Catalog only,No name match
+GitHub,blackberry/Lua,https://github.com/blackberry/Lua,Archived,Catalog only,No name match
+GitHub,blackberry/Cocos2D-X,https://github.com/blackberry/Cocos2D-X,Archived,Catalog only,No name match
+GitHub,blackberry/Core-Native-Community-Samples,https://github.com/blackberry/Core-Native-Community-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/CppUnit,https://github.com/blackberry/CppUnit,Archived,Catalog only,No name match
+GitHub,blackberry/OpenCV,https://github.com/blackberry/OpenCV,Archived,Catalog only,No name match
+GitHub,blackberry/OGRE,https://github.com/blackberry/OGRE,Archived,Catalog only,No name match
+GitHub,blackberry/SpiderMonkey,https://github.com/blackberry/SpiderMonkey,Archived,Catalog only,No name match
+GitHub,blackberry/Qt2Cascades-Samples,https://github.com/blackberry/Qt2Cascades-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/OpenTTD,https://github.com/blackberry/OpenTTD,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Dynamics-React-Native-SDK,https://github.com/blackberry/BlackBerry-Dynamics-React-Native-SDK,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/Bullet,https://github.com/blackberry/Bullet,Archived,Catalog only,No name match
+GitHub,blackberry/Presentations,https://github.com/blackberry/Presentations,Archived,Catalog only,No name match
+GitHub,blackberry/TouchControlOverlay,https://github.com/blackberry/TouchControlOverlay,Archived,Catalog only,No name match
+GitHub,blackberry/Box2D,https://github.com/blackberry/Box2D,Archived,Catalog only,No name match
+GitHub,blackberry/Cordova-Samples,https://github.com/blackberry/Cordova-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/hadoop-logdriver,https://github.com/blackberry/hadoop-logdriver,Archived,Catalog only,No name match
+GitHub,blackberry/Python,https://github.com/blackberry/Python,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-blackberry,https://github.com/blackberry/cordova-blackberry,Archived,Catalog only,No name match
+GitHub,blackberry/UBCIS,https://github.com/blackberry/UBCIS,Archived,Catalog only,No name match
+GitHub,blackberry/WebKit-Smartphone,https://github.com/blackberry/WebKit-Smartphone,Archived,Catalog only,No name match
+GitHub,blackberry/JSON_parser,https://github.com/blackberry/JSON_parser,Archived,Catalog only,No name match
+GitHub,blackberry/OggVorbis,https://github.com/blackberry/OggVorbis,Archived,Catalog only,No name match
+GitHub,blackberry/WebKit-BB10,https://github.com/blackberry/WebKit-BB10,Archived,Catalog only,No name match
+GitHub,blackberry/opendataspace-cascades,https://github.com/blackberry/opendataspace-cascades,Archived,Catalog only,No name match
+GitHub,blackberry/BES10-WebWorks,https://github.com/blackberry/BES10-WebWorks,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Dynamics-SDK-migration-toolkit,https://github.com/blackberry/BlackBerry-Dynamics-SDK-migration-toolkit,Unarchived,Readme excerpt or file,Enterprise
+GitHub,blackberry/OpenNebula-Carina,https://github.com/blackberry/OpenNebula-Carina,Archived,Catalog only,No name match
+GitHub,blackberry/WebKit-PlayBook,https://github.com/blackberry/WebKit-PlayBook,Archived,Catalog only,No name match
+GitHub,blackberry/PictureWall,https://github.com/blackberry/PictureWall,Archived,Catalog only,No name match
+GitHub,blackberry/VSPlugin,https://github.com/blackberry/VSPlugin,Archived,Catalog only,No name match
+GitHub,blackberry/ALUT,https://github.com/blackberry/ALUT,Archived,Catalog only,No name match
+GitHub,blackberry/cqlsniff,https://github.com/blackberry/cqlsniff,Archived,Catalog only,No name match
+GitHub,blackberry/BWS-Samples,https://github.com/blackberry/BWS-Samples,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/BlackBerry-Dynamics-Cordova-Samples,https://github.com/blackberry/BlackBerry-Dynamics-Cordova-Samples,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/terraform-provider-opennebula,https://github.com/blackberry/terraform-provider-opennebula,Archived,Catalog only,No name match
+GitHub,blackberry/Android-Samples,https://github.com/blackberry/Android-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/Secure-Work-Space,https://github.com/blackberry/Secure-Work-Space,Archived,Catalog only,Security or build
+GitHub,blackberry/cordova-blackberry-plugins,https://github.com/blackberry/cordova-blackberry-plugins,Archived,Catalog only,No name match
+GitHub,blackberry/android-utils,https://github.com/blackberry/android-utils,Archived,Catalog only,No name match
+GitHub,blackberry/Stepruder,https://github.com/blackberry/Stepruder,Archived,Catalog only,No name match
+GitHub,blackberry/v8,https://github.com/blackberry/v8,Archived,Catalog only,No name match
+GitHub,blackberry/chef-provisioning-opennebula,https://github.com/blackberry/chef-provisioning-opennebula,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Communication-Services-Examples,https://github.com/blackberry/BlackBerry-Communication-Services-Examples,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/BES10-Cascades,https://github.com/blackberry/BES10-Cascades,Archived,Catalog only,No name match
+GitHub,blackberry/Adafruit_NFCShield_I2C,https://github.com/blackberry/Adafruit_NFCShield_I2C,Archived,Catalog only,No name match
+GitHub,blackberry/CouchDB,https://github.com/blackberry/CouchDB,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Spark-SDK-Android-Samples,https://github.com/blackberry/BlackBerry-Spark-SDK-Android-Samples,Archived,Catalog only,Enterprise
+GitHub,blackberry/RecastNavigation,https://github.com/blackberry/RecastNavigation,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Dynamics-iOS-SDK,https://github.com/blackberry/BlackBerry-Dynamics-iOS-SDK,Unarchived,Readme excerpt or file,Enterprise
+GitHub,blackberry/CylancePROTECT-Samples,https://github.com/blackberry/CylancePROTECT-Samples,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/OData-BB10,https://github.com/blackberry/OData-BB10,Archived,Catalog only,No name match
+GitHub,blackberry/webworks-gui,https://github.com/blackberry/webworks-gui,Archived,Catalog only,No name match
+GitHub,blackberry/Community,https://github.com/blackberry/Community,Archived,Catalog only,No name match
+GitHub,blackberry/BB-BigData-Common-Utils,https://github.com/blackberry/BB-BigData-Common-Utils,Archived,Catalog only,No name match
+GitHub,blackberry/zxing,https://github.com/blackberry/zxing,Archived,Catalog only,No name match
+GitHub,blackberry/GetOpt,https://github.com/blackberry/GetOpt,Archived,Catalog only,No name match
+GitHub,blackberry/QTweetLib,https://github.com/blackberry/QTweetLib,Archived,Catalog only,No name match
+GitHub,blackberry/libqrencode,https://github.com/blackberry/libqrencode,Archived,Catalog only,No name match
+GitHub,blackberry/PCRE,https://github.com/blackberry/PCRE,Archived,Catalog only,No name match
+GitHub,blackberry/Dropwizard-Active-Directory-LDAP-Authentication,https://github.com/blackberry/Dropwizard-Active-Directory-LDAP-Authentication,Archived,Catalog only,Security or build
+GitHub,blackberry/ECMA5Extend,https://github.com/blackberry/ECMA5Extend,Archived,Catalog only,No name match
+GitHub,blackberry/bb-spark-android-samples,https://github.com/blackberry/bb-spark-android-samples,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/webworks-cli,https://github.com/blackberry/webworks-cli,Archived,Catalog only,No name match
+GitHub,blackberry/Mixpanel-BB10-OSS,https://github.com/blackberry/Mixpanel-BB10-OSS,Archived,Catalog only,No name match
+GitHub,blackberry/saturnring,https://github.com/blackberry/saturnring,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Spark-SDK-iOS-Samples,https://github.com/blackberry/BlackBerry-Spark-SDK-iOS-Samples,Archived,Catalog only,Enterprise
+GitHub,blackberry/PushPlugin,https://github.com/blackberry/PushPlugin,Archived,Catalog only,No name match
+GitHub,blackberry/BB10-Android-Runtime-Samples,https://github.com/blackberry/BB10-Android-Runtime-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/QtNfcSubset,https://github.com/blackberry/QtNfcSubset,Archived,Catalog only,No name match
+GitHub,blackberry/Construct2Plugins,https://github.com/blackberry/Construct2Plugins,Archived,Catalog only,No name match
+GitHub,blackberry/klogger,https://github.com/blackberry/klogger,Archived,Catalog only,No name match
+GitHub,blackberry/generator-beslauncher,https://github.com/blackberry/generator-beslauncher,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-js,https://github.com/blackberry/cordova-js,Archived,Catalog only,No name match
+GitHub,blackberry/bb-spark-ios-samples,https://github.com/blackberry/bb-spark-ios-samples,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/Catalogs,https://github.com/blackberry/Catalogs,Archived,Catalog only,No name match
+GitHub,blackberry/SBuilder,https://github.com/blackberry/SBuilder,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-cli,https://github.com/blackberry/cordova-cli,Archived,Catalog only,No name match
+GitHub,blackberry/BB-BigData-Log-Tools,https://github.com/blackberry/BB-BigData-Log-Tools,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry10SDK-for-SalesforceMobile,https://github.com/blackberry/BlackBerry10SDK-for-SalesforceMobile,Archived,Catalog only,No name match
+GitHub,blackberry/zxing-cpp,https://github.com/blackberry/zxing-cpp,Archived,Catalog only,No name match
+GitHub,blackberry/QtLocationSubset,https://github.com/blackberry/QtLocationSubset,Archived,Catalog only,No name match
+GitHub,blackberry/GitChefSync,https://github.com/blackberry/GitChefSync,Archived,Catalog only,No name match
+GitHub,blackberry/fog,https://github.com/blackberry/fog,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-plugman,https://github.com/blackberry/cordova-plugman,Archived,Catalog only,No name match
+GitHub,blackberry/phonegap-plugin-barcodescanner,https://github.com/blackberry/phonegap-plugin-barcodescanner,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Dynamics-Cordova-Plugins,https://github.com/blackberry/BlackBerry-Dynamics-Cordova-Plugins,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/Cordova-Kitchen-Sink,https://github.com/blackberry/Cordova-Kitchen-Sink,Archived,Catalog only,No name match
+GitHub,blackberry/bb-spark-javascript-samples,https://github.com/blackberry/bb-spark-javascript-samples,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/lifeguard,https://github.com/blackberry/lifeguard,Archived,Catalog only,No name match
+GitHub,blackberry/data-science,https://github.com/blackberry/data-science,Archived,Catalog only,No name match
+GitHub,blackberry/bb-spark-linux-samples,https://github.com/blackberry/bb-spark-linux-samples,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/Couchbase-Lite-PhoneGap-Plugin,https://github.com/blackberry/Couchbase-Lite-PhoneGap-Plugin,Archived,Catalog only,No name match
+GitHub,blackberry/kitchen-opennebula,https://github.com/blackberry/kitchen-opennebula,Archived,Catalog only,No name match
+GitHub,blackberry/MomenticsUnitTestingPlugin,https://github.com/blackberry/MomenticsUnitTestingPlugin,Archived,Catalog only,No name match
+GitHub,blackberry/Cross-Platform-Samples,https://github.com/blackberry/Cross-Platform-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/phonegap-facebook-plugin,https://github.com/blackberry/phonegap-facebook-plugin,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-plugin-contacts,https://github.com/blackberry/cordova-plugin-contacts,Archived,Catalog only,No name match
+GitHub,blackberry/browserify-sourcemap-root-transform,https://github.com/blackberry/browserify-sourcemap-root-transform,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Communications-Services-Community-Samples,https://github.com/blackberry/BlackBerry-Communications-Services-Community-Samples,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-registry-mapper,https://github.com/blackberry/cordova-registry-mapper,Archived,Catalog only,No name match
+GitHub,blackberry/GAPlugin,https://github.com/blackberry/GAPlugin,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-mobile-spec,https://github.com/blackberry/cordova-mobile-spec,Archived,Catalog only,No name match
+GitHub,blackberry/Samples-for-PhoneGap,https://github.com/blackberry/Samples-for-PhoneGap,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-plugin-zip,https://github.com/blackberry/cordova-plugin-zip,Archived,Catalog only,No name match
+GitHub,blackberry/BB-BigData-Common-TestUtils,https://github.com/blackberry/BB-BigData-Common-TestUtils,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-httpd,https://github.com/blackberry/cordova-httpd,Archived,Catalog only,No name match
+GitHub,blackberry/cordova-docs,https://github.com/blackberry/cordova-docs,Archived,Catalog only,No name match
+GitHub,blackberry/generator-cordova-plugin-bb10,https://github.com/blackberry/generator-cordova-plugin-bb10,Archived,Catalog only,No name match
+GitHub,blackberry/Kontroller,https://github.com/blackberry/Kontroller,Archived,Catalog only,No name match
+GitHub,blackberry/opendataspace-bbjava,https://github.com/blackberry/opendataspace-bbjava,Archived,Catalog only,No name match
+GitHub,blackberry/chef-nexus,https://github.com/blackberry/chef-nexus,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerryWorkspacesSamples,https://github.com/blackberry/BlackBerryWorkspacesSamples,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/BB10-UnitTestMocks,https://github.com/blackberry/BB10-UnitTestMocks,Archived,Catalog only,No name match
+GitHub,blackberry/me.apla.cordova.app-preferences,https://github.com/blackberry/me.apla.cordova.app-preferences,Archived,Catalog only,No name match
+GitHub,blackberry/Kontroller-UI,https://github.com/blackberry/Kontroller-UI,Archived,Catalog only,No name match
+GitHub,blackberry/ExternalScreen,https://github.com/blackberry/ExternalScreen,Archived,Catalog only,No name match
+GitHub,blackberry/KaBoom-API,https://github.com/blackberry/KaBoom-API,Archived,Catalog only,No name match
+GitHub,blackberry/bb-spark-cordova,https://github.com/blackberry/bb-spark-cordova,Archived,Readme excerpt or file,Enterprise
+GitHub,blackberry/cordova-plugin-lowlatencyaudio,https://github.com/blackberry/cordova-plugin-lowlatencyaudio,Archived,Catalog only,No name match
+GitHub,blackberry/generator-bb10-headless,https://github.com/blackberry/generator-bb10-headless,Archived,Catalog only,No name match
+GitHub,blackberry/BlackBerry-Dynamics-Android-WebSocket,https://github.com/blackberry/BlackBerry-Dynamics-Android-WebSocket,Archived,Readme excerpt or file,Enterprise
+GitHub,qnx/bsp_raspberrypi-bcm2712-rpi5,https://github.com/qnx/bsp_raspberrypi-bcm2712-rpi5,Unarchived,Readme excerpt or file,Board or image
+GitHub,qnx/qnx-posix-publish-subscribe,https://github.com/qnx/qnx-posix-publish-subscribe,Unarchived,Readme excerpt or file,No name match
+GitHub,qnx/Workshop,https://github.com/qnx/Workshop,Unarchived,Catalog only,No name match
+GitHub,qnx/qnx-agent-skills,https://github.com/qnx/qnx-agent-skills,Unarchived,Catalog only,No name match
+GitHub,qnx/codelabs,https://github.com/qnx/codelabs,Unarchived,Catalog only,No name match
+GitHub,qnx/bsp_raspberrypi-bcm2711-rpi4,https://github.com/qnx/bsp_raspberrypi-bcm2711-rpi4,Unarchived,Readme excerpt or file,Board or image
+GitHub,qnx/Baby-Robot-Arm-with-Gamepad-Control,https://github.com/qnx/Baby-Robot-Arm-with-Gamepad-Control,Unarchived,Catalog only,No name match
+GitHub,qnx/QNX-AI-workshop,https://github.com/qnx/QNX-AI-workshop,Unarchived,Catalog only,No name match
+GitHub,qnx/Raspberry-Pi-Hardware-Component-Samples,https://github.com/qnx/Raspberry-Pi-Hardware-Component-Samples,Unarchived,Catalog only,No name match
+GitHub,qnx/socketcan,https://github.com/qnx/socketcan,Unarchived,Catalog only,No name match
+GitHub,qnx/python3-qnx-apis,https://github.com/qnx/python3-qnx-apis,Unarchived,Readme excerpt or file,No name match
+GitHub,qnx/hailo8-qnx-pcie-driver,https://github.com/qnx/hailo8-qnx-pcie-driver,Unarchived,Catalog only,No name match
+GitHub,qnx/claude-code-qnx,https://github.com/qnx/claude-code-qnx,Unarchived,Catalog only,No name match
+GitHub,qnx/frame-buffer-console,https://github.com/qnx/frame-buffer-console,Unarchived,Catalog only,No name match
+GitHub,qnx/qdd-labwc-xfce4,https://github.com/qnx/qdd-labwc-xfce4,Unarchived,Catalog only,No name match
+GitHub,qnx/qnx-backgrounds,https://github.com/qnx/qnx-backgrounds,Unarchived,Catalog only,No name match
+GitHub,qnx/.github,https://github.com/qnx/.github,Unarchived,Catalog only,No name match
+GitHub,qnx/gemini-cli-qnx,https://github.com/qnx/gemini-cli-qnx,Unarchived,Catalog only,No name match
+GitHub,qnx/mcap,https://github.com/qnx/mcap,Unarchived,Catalog only,No name match
+GitHub,qnx/QNX-Toolkit-for-VS-Code-Examples,https://github.com/qnx/QNX-Toolkit-for-VS-Code-Examples,Unarchived,Catalog only,No name match
+GitHub,qnx/googlecodelabs-tools,https://github.com/qnx/googlecodelabs-tools,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/build-files,https://github.com/qnx-ports/build-files,Unarchived,Readme excerpt or file,Security or build
+GitHub,qnx-ports/c-ares,https://github.com/qnx-ports/c-ares,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/aports,https://github.com/qnx-ports/aports,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/epoll,https://github.com/qnx-ports/epoll,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/perfetto,https://github.com/qnx-ports/perfetto,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libmetal,https://github.com/qnx-ports/libmetal,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/grpc,https://github.com/qnx-ports/grpc,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/tensorflow,https://github.com/qnx-ports/tensorflow,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/weston,https://github.com/qnx-ports/weston,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rust,https://github.com/qnx-ports/rust,Unarchived,Readme excerpt or file,Security or build
+GitHub,qnx-ports/mosquitto,https://github.com/qnx-ports/mosquitto,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/lighttpd1.4,https://github.com/qnx-ports/lighttpd1.4,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/RetroArch,https://github.com/qnx-ports/RetroArch,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/qsc-apk,https://github.com/qnx-ports/qsc-apk,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/bash,https://github.com/qnx-ports/bash,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/muslflt,https://github.com/qnx-ports/muslflt,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libsysv-ipc-shim,https://github.com/qnx-ports/libsysv-ipc-shim,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/up-cpp,https://github.com/qnx-ports/up-cpp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/iperf2,https://github.com/qnx-ports/iperf2,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rapidjson,https://github.com/qnx-ports/rapidjson,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/CANdb,https://github.com/qnx-ports/CANdb,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rtl-sdr,https://github.com/qnx-ports/rtl-sdr,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/flatbuffers,https://github.com/qnx-ports/flatbuffers,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/aws-c-io,https://github.com/qnx-ports/aws-c-io,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/tflite-micro,https://github.com/qnx-ports/tflite-micro,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/tokio,https://github.com/qnx-ports/tokio,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cap-std,https://github.com/qnx-ports/cap-std,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/abseil-cpp,https://github.com/qnx-ports/abseil-cpp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/glib,https://github.com/qnx-ports/glib,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/METIS,https://github.com/qnx-ports/METIS,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libev,https://github.com/qnx-ports/libev,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/pistache,https://github.com/qnx-ports/pistache,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/neovim,https://github.com/qnx-ports/neovim,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cups,https://github.com/qnx-ports/cups,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/openssl,https://github.com/qnx-ports/openssl,Unarchived,Readme excerpt or file,Security or build
+GitHub,qnx-ports/MNN,https://github.com/qnx-ports/MNN,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/skalibs,https://github.com/qnx-ports/skalibs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libwebsockets,https://github.com/qnx-ports/libwebsockets,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/alsa-utils,https://github.com/qnx-ports/alsa-utils,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/git2-rs,https://github.com/qnx-ports/git2-rs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/go,https://github.com/qnx-ports/go,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/mujoco,https://github.com/qnx-ports/mujoco,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/tinyxml2,https://github.com/qnx-ports/tinyxml2,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/vsomeip,https://github.com/qnx-ports/vsomeip,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/protobuf,https://github.com/qnx-ports/protobuf,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/oneDNN,https://github.com/qnx-ports/oneDNN,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gdal,https://github.com/qnx-ports/gdal,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cryptography,https://github.com/qnx-ports/cryptography,Unarchived,Catalog only,Security or build
+GitHub,qnx-ports/openvino,https://github.com/qnx-ports/openvino,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/xmlto,https://github.com/qnx-ports/xmlto,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/Catch2,https://github.com/qnx-ports/Catch2,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/farmhash,https://github.com/qnx-ports/farmhash,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/sentencepiece,https://github.com/qnx-ports/sentencepiece,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ROCm-Device-Libs,https://github.com/qnx-ports/ROCm-Device-Libs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/busybox,https://github.com/qnx-ports/busybox,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/node,https://github.com/qnx-ports/node,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/scikit-build,https://github.com/qnx-ports/scikit-build,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ggml,https://github.com/qnx-ports/ggml,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/osg2vsg,https://github.com/qnx-ports/osg2vsg,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/term,https://github.com/qnx-ports/term,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/dnsmasq,https://github.com/qnx-ports/dnsmasq,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libpnet,https://github.com/qnx-ports/libpnet,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/apk-tools,https://github.com/qnx-ports/apk-tools,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ros2,https://github.com/qnx-ports/ros2,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/Fast-DDS,https://github.com/qnx-ports/Fast-DDS,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/perl-cross,https://github.com/qnx-ports/perl-cross,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/aws-crt-cpp,https://github.com/qnx-ports/aws-crt-cpp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libxcb,https://github.com/qnx-ports/libxcb,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gz-common,https://github.com/qnx-ports/gz-common,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/vsgExamples,https://github.com/qnx-ports/vsgExamples,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/zenoh-cpp,https://github.com/qnx-ports/zenoh-cpp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/up-conan-recipes,https://github.com/qnx-ports/up-conan-recipes,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/OpenBLAS,https://github.com/qnx-ports/OpenBLAS,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gloo,https://github.com/qnx-ports/gloo,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/wayland,https://github.com/qnx-ports/wayland,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/intel-oneDNN,https://github.com/qnx-ports/intel-oneDNN,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/pybind11_json,https://github.com/qnx-ports/pybind11_json,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/icu,https://github.com/qnx-ports/icu,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/samba,https://github.com/qnx-ports/samba,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/socket2-rs,https://github.com/qnx-ports/socket2-rs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gz-plugin,https://github.com/qnx-ports/gz-plugin,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/check,https://github.com/qnx-ports/check,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/benchmark,https://github.com/qnx-ports/benchmark,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libretro-2048,https://github.com/qnx-ports/libretro-2048,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/abuild,https://github.com/qnx-ports/abuild,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/target-lexicon,https://github.com/qnx-ports/target-lexicon,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/sscep,https://github.com/qnx-ports/sscep,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/xet-core,https://github.com/qnx-ports/xet-core,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/lldpd,https://github.com/qnx-ports/lldpd,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/nghttp2,https://github.com/qnx-ports/nghttp2,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/riegeli,https://github.com/qnx-ports/riegeli,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/nspr,https://github.com/qnx-ports/nspr,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/mlas,https://github.com/qnx-ports/mlas,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/assimp,https://github.com/qnx-ports/assimp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/pydantic,https://github.com/qnx-ports/pydantic,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/SuiteSparse,https://github.com/qnx-ports/SuiteSparse,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/unbound,https://github.com/qnx-ports/unbound,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/sudo,https://github.com/qnx-ports/sudo,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/strongswan,https://github.com/qnx-ports/strongswan,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/acados,https://github.com/qnx-ports/acados,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/OpenSceneGraph,https://github.com/qnx-ports/OpenSceneGraph,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/psutil,https://github.com/qnx-ports/psutil,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/hypothesis,https://github.com/qnx-ports/hypothesis,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/go-isatty,https://github.com/qnx-ports/go-isatty,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cc-rs,https://github.com/qnx-ports/cc-rs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/sysbench,https://github.com/qnx-ports/sysbench,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/onnxruntime,https://github.com/qnx-ports/onnxruntime,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/pandas,https://github.com/qnx-ports/pandas,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/boringssl,https://github.com/qnx-ports/boringssl,Unarchived,Catalog only,Security or build
+GitHub,qnx-ports/graphene,https://github.com/qnx-ports/graphene,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/lely-core,https://github.com/qnx-ports/lely-core,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/XNNPACK,https://github.com/qnx-ports/XNNPACK,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rocm-llvm,https://github.com/qnx-ports/rocm-llvm,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/openrc,https://github.com/qnx-ports/openrc,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/filetime,https://github.com/qnx-ports/filetime,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/hailort,https://github.com/qnx-ports/hailort,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/htop,https://github.com/qnx-ports/htop,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/inventory,https://github.com/qnx-ports/inventory,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ripgrep,https://github.com/qnx-ports/ripgrep,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/uv,https://github.com/qnx-ports/uv,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/perl5,https://github.com/qnx-ports/perl5,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/sdl2-compat,https://github.com/qnx-ports/sdl2-compat,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libxkbcommon,https://github.com/qnx-ports/libxkbcommon,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/SOEM,https://github.com/qnx-ports/SOEM,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/uvloop,https://github.com/qnx-ports/uvloop,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/llvm-project,https://github.com/qnx-ports/llvm-project,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/aws-c-common,https://github.com/qnx-ports/aws-c-common,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/mimalloc,https://github.com/qnx-ports/mimalloc,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rust-errno,https://github.com/qnx-ports/rust-errno,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/SDL,https://github.com/qnx-ports/SDL,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/FreeImage,https://github.com/qnx-ports/FreeImage,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libuv,https://github.com/qnx-ports/libuv,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/fribidi,https://github.com/qnx-ports/fribidi,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/kineto,https://github.com/qnx-ports/kineto,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ntttcp-for-linux,https://github.com/qnx-ports/ntttcp-for-linux,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/qnx-ros2-workspace,https://github.com/qnx-ports/qnx-ros2-workspace,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libssh2,https://github.com/qnx-ports/libssh2,Unarchived,Catalog only,Security or build
+GitHub,qnx-ports/gz-gui,https://github.com/qnx-ports/gz-gui,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/pytorch,https://github.com/qnx-ports/pytorch,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/VulkanSceneGraph,https://github.com/qnx-ports/VulkanSceneGraph,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/azure-iot-sdk-c,https://github.com/qnx-ports/azure-iot-sdk-c,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libyuv,https://github.com/qnx-ports/libyuv,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/s2n-tls,https://github.com/qnx-ports/s2n-tls,Unarchived,Catalog only,Security or build
+GitHub,qnx-ports/libyaml,https://github.com/qnx-ports/libyaml,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ogre,https://github.com/qnx-ports/ogre,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/jiter,https://github.com/qnx-ports/jiter,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/patchelf,https://github.com/qnx-ports/patchelf,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/openpi,https://github.com/qnx-ports/openpi,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libarchive,https://github.com/qnx-ports/libarchive,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rviz,https://github.com/qnx-ports/rviz,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/csmith,https://github.com/qnx-ports/csmith,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/lua,https://github.com/qnx-ports/lua,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libxml2,https://github.com/qnx-ports/libxml2,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/HIPCC,https://github.com/qnx-ports/HIPCC,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/iperf3,https://github.com/qnx-ports/iperf3,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gz-rendering,https://github.com/qnx-ports/gz-rendering,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/whisper.cpp,https://github.com/qnx-ports/whisper.cpp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/glog,https://github.com/qnx-ports/glog,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/btop,https://github.com/qnx-ports/btop,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ntpsec,https://github.com/qnx-ports/ntpsec,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/chipStar,https://github.com/qnx-ports/chipStar,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/librealsense,https://github.com/qnx-ports/librealsense,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gz-msgs,https://github.com/qnx-ports/gz-msgs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/asio,https://github.com/qnx-ports/asio,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/mason.nvim,https://github.com/qnx-ports/mason.nvim,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/eigen,https://github.com/qnx-ports/eigen,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/mosh,https://github.com/qnx-ports/mosh,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/mcap,https://github.com/qnx-ports/mcap,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/OpenNI2,https://github.com/qnx-ports/OpenNI2,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/fastfetch,https://github.com/qnx-ports/fastfetch,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/labwc,https://github.com/qnx-ports/labwc,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/wlroots,https://github.com/qnx-ports/wlroots,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gz-sim,https://github.com/qnx-ports/gz-sim,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/sys,https://github.com/qnx-ports/sys,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/nix,https://github.com/qnx-ports/nix,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/vlc,https://github.com/qnx-ports/vlc,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/AMQP-CPP,https://github.com/qnx-ports/AMQP-CPP,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/jansson,https://github.com/qnx-ports/jansson,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gyp-next,https://github.com/qnx-ports/gyp-next,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/getrandom-rs,https://github.com/qnx-ports/getrandom-rs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rustix,https://github.com/qnx-ports/rustix,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gtk-llm-chat,https://github.com/qnx-ports/gtk-llm-chat,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/restbed,https://github.com/qnx-ports/restbed,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libretro-samples,https://github.com/qnx-ports/libretro-samples,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/Fast-CDR,https://github.com/qnx-ports/Fast-CDR,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cairo,https://github.com/qnx-ports/cairo,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/dump1090,https://github.com/qnx-ports/dump1090,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/mediapipe,https://github.com/qnx-ports/mediapipe,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/xtl,https://github.com/qnx-ports/xtl,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/platform-info,https://github.com/qnx-ports/platform-info,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/maturin,https://github.com/qnx-ports/maturin,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/pixman,https://github.com/qnx-ports/pixman,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/memory,https://github.com/qnx-ports/memory,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/g3log,https://github.com/qnx-ports/g3log,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/tftp-hpa,https://github.com/qnx-ports/tftp-hpa,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/qualcomm-alsa,https://github.com/qnx-ports/qualcomm-alsa,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/MPItrampoline,https://github.com/qnx-ports/MPItrampoline,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/mame,https://github.com/qnx-ports/mame,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ComputeLibrary,https://github.com/qnx-ports/ComputeLibrary,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cpython,https://github.com/qnx-ports/cpython,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/safetensors,https://github.com/qnx-ports/safetensors,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/xkeyboard-config,https://github.com/qnx-ports/xkeyboard-config,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cairo-test-result,https://github.com/qnx-ports/cairo-test-result,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/pdfium,https://github.com/qnx-ports/pdfium,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gitoxide,https://github.com/qnx-ports/gitoxide,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libutempter,https://github.com/qnx-ports/libutempter,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libffi,https://github.com/qnx-ports/libffi,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/mio,https://github.com/qnx-ports/mio,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cJSON,https://github.com/qnx-ports/cJSON,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/googletest,https://github.com/qnx-ports/googletest,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/oneTBB,https://github.com/qnx-ports/oneTBB,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/godot-QNX,https://github.com/qnx-ports/godot-QNX,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/es-theme-qnx,https://github.com/qnx-ports/es-theme-qnx,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/fontconfig,https://github.com/qnx-ports/fontconfig,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rocm-systems,https://github.com/qnx-ports/rocm-systems,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ode,https://github.com/qnx-ports/ode,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libevent,https://github.com/qnx-ports/libevent,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ring-rs,https://github.com/qnx-ports/ring-rs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gtsam,https://github.com/qnx-ports/gtsam,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libusb,https://github.com/qnx-ports/libusb,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/zenoh-pico,https://github.com/qnx-ports/zenoh-pico,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/up-transport-zenoh-cpp,https://github.com/qnx-ports/up-transport-zenoh-cpp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/brotli,https://github.com/qnx-ports/brotli,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cargo,https://github.com/qnx-ports/cargo,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/dlt-daemon,https://github.com/qnx-ports/dlt-daemon,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/EmulationStation,https://github.com/qnx-ports/EmulationStation,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/clapack,https://github.com/qnx-ports/clapack,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libcamera,https://github.com/qnx-ports/libcamera,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/xla,https://github.com/qnx-ports/xla,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ZeroTierOne,https://github.com/qnx-ports/ZeroTierOne,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/BLAKE3,https://github.com/qnx-ports/BLAKE3,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rust-ctrlc,https://github.com/qnx-ports/rust-ctrlc,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/signal-hook,https://github.com/qnx-ports/signal-hook,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/dart,https://github.com/qnx-ports/dart,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/KTX-Software,https://github.com/qnx-ports/KTX-Software,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/executorch,https://github.com/qnx-ports/executorch,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/nss,https://github.com/qnx-ports/nss,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/sleef,https://github.com/qnx-ports/sleef,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/stable-diffusion.cpp,https://github.com/qnx-ports/stable-diffusion.cpp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/pygame,https://github.com/qnx-ports/pygame,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/dhcpcd,https://github.com/qnx-ports/dhcpcd,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/arrow-testing,https://github.com/qnx-ports/arrow-testing,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/arrow,https://github.com/qnx-ports/arrow,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/SDL_ttf,https://github.com/qnx-ports/SDL_ttf,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/open-amp,https://github.com/qnx-ports/open-amp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/check-tools,https://github.com/qnx-ports/check-tools,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/webrtc,https://github.com/qnx-ports/webrtc,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/llama.cpp,https://github.com/qnx-ports/llama.cpp,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/qdirstat,https://github.com/qnx-ports/qdirstat,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/bazel,https://github.com/qnx-ports/bazel,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/rust_libloading,https://github.com/qnx-ports/rust_libloading,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/cpuinfo,https://github.com/qnx-ports/cpuinfo,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/OpenTTD,https://github.com/qnx-ports/OpenTTD,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/re2,https://github.com/qnx-ports/re2,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/onnx,https://github.com/qnx-ports/onnx,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/jdk25u,https://github.com/qnx-ports/jdk25u,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/avahi,https://github.com/qnx-ports/avahi,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/memmap2-rs,https://github.com/qnx-ports/memmap2-rs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/espeak-ng,https://github.com/qnx-ports/espeak-ng,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/tera_renderer,https://github.com/qnx-ports/tera_renderer,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/WebKit,https://github.com/qnx-ports/WebKit,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/boost,https://github.com/qnx-ports/boost,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libadwaita,https://github.com/qnx-ports/libadwaita,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/piper1-gpl,https://github.com/qnx-ports/piper1-gpl,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/.github,https://github.com/qnx-ports/.github,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/opencv,https://github.com/qnx-ports/opencv,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gtk,https://github.com/qnx-ports/gtk,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/freetype,https://github.com/qnx-ports/freetype,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gflags,https://github.com/qnx-ports/gflags,Archived,Catalog only,No name match
+GitHub,qnx-ports/gnutls,https://github.com/qnx-ports/gnutls,Unarchived,Catalog only,Security or build
+GitHub,qnx-ports/libdaemon,https://github.com/qnx-ports/libdaemon,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/libc-rs,https://github.com/qnx-ports/libc-rs,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/gz-transport,https://github.com/qnx-ports/gz-transport,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/ruy,https://github.com/qnx-ports/ruy,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/numpy,https://github.com/qnx-ports/numpy,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/c-blosc,https://github.com/qnx-ports/c-blosc,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/capnproto,https://github.com/qnx-ports/capnproto,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/7zip,https://github.com/qnx-ports/7zip,Unarchived,Catalog only,No name match
+GitHub,qnx-ports/chrony,https://github.com/qnx-ports/chrony,Unarchived,Catalog only,No name match
+Build index,asio,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/asio/README.md,Check upstream,Index entry,No name match
+Build index,catch2,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/catch2/README.md,Check upstream,Index entry,No name match
+Build index,cmake,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/cmake/README.md,Check upstream,Index entry,No name match
+Build index,gtest,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/gtest/README.md,Check upstream,Index entry,No name match
+Build index,iperf2,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/iperf2/README.md,Check upstream,Index entry,No name match
+Build index,iperf3,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/iperf3/README.md,Check upstream,Index entry,No name match
+Build index,lighttpd1.4,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/lighttpd1.4/README.md,Check upstream,Index entry,No name match
+Build index,perl5,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/perl5/README.md,Check upstream,Index entry,No name match
+Build index,protobuf,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/protobuf/README.md,Check upstream,Index entry,No name match
+Build index,restbed,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/restbed/README.md,Check upstream,Index entry,No name match
+Build index,up-core-api,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/up-core-api/README.md,Check upstream,Index entry,No name match
+Build index,up-cpp,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/up-cpp/README.md,Check upstream,Index entry,No name match
+Build index,up-transport-zenoh-cpp,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/up-transport-zenoh-cpp/README.md,Check upstream,Index entry,No name match
+Build index,zenoh-cpp,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/zenoh-cpp/README.md,Check upstream,Index entry,No name match
+Build index,zenoh-pico,https://github.com/qnx-ports/build-files/blob/main/conan/recipes/zenoh-pico/README.md,Check upstream,Index entry,No name match
+Build index,ComputeLibrary,https://github.com/qnx-ports/build-files/blob/main/ports/ComputeLibrary/README.md,Check upstream,Index entry,No name match
+Build index,Fast-CDR,https://github.com/qnx-ports/build-files/blob/main/ports/Fast-CDR/README.md,Check upstream,Index entry,No name match
+Build index,Fast-DDS,https://github.com/qnx-ports/build-files/blob/main/ports/Fast-DDS/README.md,Check upstream,Index entry,No name match
+Build index,OpenBLAS,https://github.com/qnx-ports/build-files/blob/main/ports/OpenBLAS/README.md,Check upstream,Index entry,No name match
+Build index,abseil-cpp,https://github.com/qnx-ports/build-files/blob/main/ports/abseil-cpp/README.md,Check upstream,Index entry,No name match
+Build index,asio,https://github.com/qnx-ports/build-files/blob/main/ports/asio/README.md,Check upstream,Index entry,No name match
+Build index,aws-c-cal,https://github.com/qnx-ports/build-files/blob/main/ports/aws-c-cal/README.md,Check upstream,Index entry,No name match
+Build index,aws-c-common,https://github.com/qnx-ports/build-files/blob/main/ports/aws-c-common/README.md,Check upstream,Index entry,No name match
+Build index,aws-c-io,https://github.com/qnx-ports/build-files/blob/main/ports/aws-c-io/README.md,Check upstream,Index entry,No name match
+Build index,aws-crt-cpp,https://github.com/qnx-ports/build-files/blob/main/ports/aws-crt-cpp/README.md,Check upstream,Index entry,No name match
+Build index,azure-iot-sdk-c,https://github.com/qnx-ports/build-files/blob/main/ports/azure-iot-sdk-c/README.md,Check upstream,Index entry,No name match
+Build index,bash,https://github.com/qnx-ports/build-files/blob/main/ports/bash/README.md,Check upstream,Index entry,No name match
+Build index,benchmark,https://github.com/qnx-ports/build-files/blob/main/ports/benchmark/README.md,Check upstream,Index entry,No name match
+Build index,boost,https://github.com/qnx-ports/build-files/blob/main/ports/boost/README.md,Check upstream,Index entry,No name match
+Build index,brotli,https://github.com/qnx-ports/build-files/blob/main/ports/brotli/README.md,Check upstream,Index entry,No name match
+Build index,bzip2,https://github.com/qnx-ports/build-files/blob/main/ports/bzip2/README.md,Check upstream,Index entry,No name match
+Build index,CANdb,https://github.com/qnx-ports/build-files/blob/main/ports/CANdb/README.md,Check upstream,Index entry,No name match
+Build index,Catch2,https://github.com/qnx-ports/build-files/blob/main/ports/Catch2/README.md,Check upstream,Index entry,No name match
+Build index,check,https://github.com/qnx-ports/build-files/blob/main/ports/check/README.md,Check upstream,Index entry,No name match
+Build index,chrony,https://github.com/qnx-ports/build-files/blob/main/ports/chrony/README.md,Check upstream,Index entry,No name match
+Build index,cJSON,https://github.com/qnx-ports/build-files/blob/main/ports/cJSON/README.md,Check upstream,Index entry,No name match
+Build index,c-ares,https://github.com/qnx-ports/build-files/blob/main/ports/c-ares/README.md,Check upstream,Index entry,No name match
+Build index,cairo,https://github.com/qnx-ports/build-files/blob/main/ports/cairo/README.md,Check upstream,Index entry,No name match
+Build index,capnproto,https://github.com/qnx-ports/build-files/blob/main/ports/capnproto/README.md,Check upstream,Index entry,No name match
+Build index,ceres-solver,https://github.com/qnx-ports/build-files/blob/main/ports/ceres-solver/README.md,Check upstream,Index entry,No name match
+Build index,clapack,https://github.com/qnx-ports/build-files/blob/main/ports/clapack/README.md,Check upstream,Index entry,No name match
+Build index,cpuinfo,https://github.com/qnx-ports/build-files/blob/main/ports/cpuinfo/README.md,Check upstream,Index entry,No name match
+Build index,csmith,https://github.com/qnx-ports/build-files/blob/main/ports/csmith/README.md,Check upstream,Index entry,No name match
+Build index,cunit,https://github.com/qnx-ports/build-files/blob/main/ports/cunit/README.md,Check upstream,Index entry,No name match
+Build index,curl,https://github.com/qnx-ports/build-files/blob/main/ports/curl/README.md,Check upstream,Index entry,No name match
+Build index,dlt-daemon,https://github.com/qnx-ports/build-files/blob/main/ports/dlt-daemon/README.md,Check upstream,Index entry,No name match
+Build index,eigen,https://github.com/qnx-ports/build-files/blob/main/ports/eigen/README.md,Check upstream,Index entry,No name match
+Build index,EmulationStation,https://github.com/qnx-ports/build-files/blob/main/ports/RetroPie/EmulationStation/README.md,Check upstream,Index entry,No name match
+Build index,epoll,https://github.com/qnx-ports/build-files/blob/main/ports/epoll/README.md,Check upstream,Index entry,No name match
+Build index,farmhash,https://github.com/qnx-ports/build-files/blob/main/ports/farmhash/README.md,Check upstream,Index entry,No name match
+Build index,flatbuffers,https://github.com/qnx-ports/build-files/blob/main/ports/flatbuffers/README.md,Check upstream,Index entry,No name match
+Build index,fontconfig,https://github.com/qnx-ports/build-files/blob/main/ports/fontconfig/README.md,Check upstream,Index entry,No name match
+Build index,foonathan_memory_vendor,https://github.com/qnx-ports/build-files/blob/main/ports/foonathan_memory_vendor/README.md,Check upstream,Index entry,No name match
+Build index,FreeImage,https://github.com/qnx-ports/build-files/blob/main/ports/FreeImage/README.md,Check upstream,Index entry,No name match
+Build index,freetype,https://github.com/qnx-ports/build-files/blob/main/ports/freetype/README.md,Check upstream,Index entry,No name match
+Build index,fribidi,https://github.com/qnx-ports/build-files/blob/main/ports/fribidi/README.md,Check upstream,Index entry,No name match
+Build index,g3log,https://github.com/qnx-ports/build-files/blob/main/ports/g3log/README.md,Check upstream,Index entry,No name match
+Build index,gdk-pixbuf,https://github.com/qnx-ports/build-files/blob/main/ports/gdk-pixbuf/README.md,Check upstream,Index entry,No name match
+Build index,gettext-runtime,https://github.com/qnx-ports/build-files/blob/main/ports/gettext-runtime/README.md,Check upstream,Index entry,No name match
+Build index,gflags,https://github.com/qnx-ports/build-files/blob/main/ports/gflags/README.md,Check upstream,Index entry,No name match
+Build index,glib,https://github.com/qnx-ports/build-files/blob/main/ports/glib/README.md,Check upstream,Index entry,No name match
+Build index,glog,https://github.com/qnx-ports/build-files/blob/main/ports/glog/README.md,Check upstream,Index entry,No name match
+Build index,gmp,https://github.com/qnx-ports/build-files/blob/main/ports/gmp/README.md,Check upstream,Index entry,No name match
+Build index,gnutls,https://github.com/qnx-ports/build-files/blob/main/ports/gnutls/README.md,Check upstream,Index entry,Security or build
+Build index,googletest,https://github.com/qnx-ports/build-files/blob/main/ports/googletest/README.md,Check upstream,Index entry,No name match
+Build index,graphene,https://github.com/qnx-ports/build-files/blob/main/ports/graphene/README.md,Check upstream,Index entry,No name match
+Build index,graphite,https://github.com/qnx-ports/build-files/blob/main/ports/graphite/README.md,Check upstream,Index entry,No name match
+Build index,grpc,https://github.com/qnx-ports/build-files/blob/main/ports/grpc/README.md,Check upstream,Index entry,No name match
+Build index,gtk,https://github.com/qnx-ports/build-files/blob/main/ports/gtk/README.md,Check upstream,Index entry,No name match
+Build index,gtsam,https://github.com/qnx-ports/build-files/blob/main/ports/gtsam/README.md,Check upstream,Index entry,No name match
+Build index,harfbuzz,https://github.com/qnx-ports/build-files/blob/main/ports/harfbuzz/README.md,Check upstream,Index entry,No name match
+Build index,icu,https://github.com/qnx-ports/build-files/blob/main/ports/icu/README.md,Check upstream,Index entry,No name match
+Build index,jansson,https://github.com/qnx-ports/build-files/blob/main/ports/jansson/README.md,Check upstream,Index entry,No name match
+Build index,kineto,https://github.com/qnx-ports/build-files/blob/main/ports/kineto/README.md,Check upstream,Index entry,No name match
+Build index,lely-core,https://github.com/qnx-ports/build-files/blob/main/ports/lely-core/README.md,Check upstream,Index entry,No name match
+Build index,libcamera,https://github.com/qnx-ports/build-files/blob/main/ports/libcamera/README.md,Check upstream,Index entry,No name match
+Build index,libdatrie,https://github.com/qnx-ports/build-files/blob/main/ports/libdatrie/README.md,Check upstream,Index entry,No name match
+Build index,libev,https://github.com/qnx-ports/build-files/blob/main/ports/libev/README.md,Check upstream,Index entry,No name match
+Build index,libevent,https://github.com/qnx-ports/build-files/blob/main/ports/libevent/README.md,Check upstream,Index entry,No name match
+Build index,libexpat,https://github.com/qnx-ports/build-files/blob/main/ports/libexpat/README.md,Check upstream,Index entry,No name match
+Build index,libffi,https://github.com/qnx-ports/build-files/blob/main/ports/libffi/README.md,Check upstream,Index entry,No name match
+Build index,libiconv,https://github.com/qnx-ports/build-files/blob/main/ports/libiconv/README.md,Check upstream,Index entry,No name match
+Build index,libjpeg-turbo,https://github.com/qnx-ports/build-files/blob/main/ports/libjpeg-turbo/README.md,Check upstream,Index entry,No name match
+Build index,libjson,https://github.com/qnx-ports/build-files/blob/main/ports/libjson/README.md,Check upstream,Index entry,No name match
+Build index,libmetal,https://github.com/qnx-ports/build-files/blob/main/ports/libmetal/README.md,Check upstream,Index entry,No name match
+Build index,libpng,https://github.com/qnx-ports/build-files/blob/main/ports/libpng/README.md,Check upstream,Index entry,No name match
+Build index,libsndfile,https://github.com/qnx-ports/build-files/blob/main/ports/libsndfile/README.md,Check upstream,Index entry,No name match
+Build index,libssh2,https://github.com/qnx-ports/build-files/blob/main/ports/libssh2/README.md,Check upstream,Index entry,Security or build
+Build index,libthai,https://github.com/qnx-ports/build-files/blob/main/ports/libthai/README.md,Check upstream,Index entry,No name match
+Build index,libuv,https://github.com/qnx-ports/build-files/blob/main/ports/libuv/README.md,Check upstream,Index entry,No name match
+Build index,libusb,https://github.com/qnx-ports/build-files/blob/main/ports/libusb/README.md,Check upstream,Index entry,No name match
+Build index,libwebsockets,https://github.com/qnx-ports/build-files/blob/main/ports/libwebsockets/README.md,Check upstream,Index entry,No name match
+Build index,libxml2,https://github.com/qnx-ports/build-files/blob/main/ports/libxml2/README.md,Check upstream,Index entry,No name match
+Build index,libyuv,https://github.com/qnx-ports/build-files/blob/main/ports/libyuv/README.md,Check upstream,Index entry,No name match
+Build index,libxkbcommon,https://github.com/qnx-ports/build-files/blob/main/ports/libxkbcommon/README.md,Check upstream,Index entry,No name match
+Build index,libyaml,https://github.com/qnx-ports/build-files/blob/main/ports/libyaml/README.md,Check upstream,Index entry,No name match
+Build index,libzmq,https://github.com/qnx-ports/build-files/blob/main/ports/libzmq/README.md,Check upstream,Index entry,No name match
+Build index,lighttpd1.4,https://github.com/qnx-ports/build-files/blob/main/ports/lighttpd1.4/README.md,Check upstream,Index entry,No name match
+Build index,lmbench,https://github.com/qnx-ports/build-files/blob/main/ports/lmbench/README.md,Check upstream,Index entry,No name match
+Build index,lua,https://github.com/qnx-ports/build-files/blob/main/ports/lua/README.md,Check upstream,Index entry,No name match
+Build index,lz4,https://github.com/qnx-ports/build-files/blob/main/ports/lz4/README.md,Check upstream,Index entry,No name match
+Build index,mame,https://github.com/qnx-ports/build-files/blob/main/ports/mame/README.md,Check upstream,Index entry,No name match
+Build index,memory,https://github.com/qnx-ports/build-files/blob/main/ports/memory/README.md,Check upstream,Index entry,No name match
+Build index,METIS,https://github.com/qnx-ports/build-files/blob/main/ports/METIS/README.md,Check upstream,Index entry,No name match
+Build index,minicom,https://github.com/qnx-ports/build-files/blob/main/ports/minicom/README.md,Check upstream,Index entry,No name match
+Build index,mosquitto,https://github.com/qnx-ports/build-files/blob/main/ports/mosquitto/README.md,Check upstream,Index entry,No name match
+Build index,muslflt,https://github.com/qnx-ports/build-files/blob/main/ports/muslflt/README.md,Check upstream,Index entry,No name match
+Build index,nanosvg,https://github.com/qnx-ports/build-files/blob/main/ports/nanosvg/README.md,Check upstream,Index entry,No name match
+Build index,nettle,https://github.com/qnx-ports/build-files/blob/main/ports/nettle/README.md,Check upstream,Index entry,Security or build
+Build index,nghttp2,https://github.com/qnx-ports/build-files/blob/main/ports/nghttp2/README.md,Check upstream,Index entry,No name match
+Build index,numpy,https://github.com/qnx-ports/build-files/blob/main/ports/numpy/README.md,Check upstream,Index entry,No name match
+Build index,numpy2,https://github.com/qnx-ports/build-files/blob/main/ports/numpy2/README.md,Check upstream,Index entry,No name match
+Build index,ntpsec,https://github.com/qnx-ports/build-files/blob/main/ports/NTPsec/README.md,Check upstream,Index entry,No name match
+Build index,openal-soft,https://github.com/qnx-ports/build-files/blob/main/ports/openal-soft/README.md,Check upstream,Index entry,No name match
+Build index,opencv,https://github.com/qnx-ports/build-files/blob/main/ports/opencv/README.md,Check upstream,Index entry,No name match
+Build index,openssl 3.5.4,https://github.com/qnx-ports/openssl-companion/tree/qnx-openssl-3.5.4,Check upstream,Index entry,Security or build
+Build index,openssl 3.6.0,https://github.com/qnx-ports/openssl-companion/tree/qnx-openssl-3.6.0,Check upstream,Index entry,Security or build
+Build index,oneTBB,https://github.com/qnx-ports/build-files/blob/main/ports/oneTBB/README.md,Check upstream,Index entry,No name match
+Build index,onnx,https://github.com/qnx-ports/build-files/blob/main/ports/onnx/README.md,Check upstream,Index entry,No name match
+Build index,onnxruntime,https://github.com/qnx-ports/build-files/blob/main/ports/onnxruntime/README.md,Check upstream,Index entry,No name match
+Build index,OpenTTD,https://github.com/qnx-ports/build-files/blob/main/ports/RetroPie/OpenTTD/README.md,Check upstream,Index entry,No name match
+Build index,open-amp,https://github.com/qnx-ports/build-files/blob/main/ports/open-amp/README.md,Check upstream,Index entry,No name match
+Build index,pandas,https://github.com/qnx-ports/build-files/blob/main/ports/pandas/README.md,Check upstream,Index entry,No name match
+Build index,pcre2,https://github.com/qnx-ports/build-files/blob/main/ports/pcre2/README.md,Check upstream,Index entry,No name match
+Build index,pdfium,https://github.com/qnx-ports/build-files/blob/main/ports/pdfium/README.md,Check upstream,Index entry,No name match
+Build index,perl5,https://github.com/qnx-ports/build-files/blob/main/ports/perl5/README.md,Check upstream,Index entry,No name match
+Build index,pixman,https://github.com/qnx-ports/build-files/blob/main/ports/pixman/README.md,Check upstream,Index entry,No name match
+Build index,protobuf,https://github.com/qnx-ports/build-files/blob/main/ports/protobuf/README.md,Check upstream,Index entry,No name match
+Build index,pugixml,https://github.com/qnx-ports/build-files/blob/main/ports/pugixml/README.md,Check upstream,Index entry,No name match
+Build index,pytorch,https://github.com/qnx-ports/build-files/blob/main/ports/pytorch/README.md,Check upstream,Index entry,No name match
+Build index,qt,https://github.com/qnx-ports/build-files/blob/main/ports/qt/README.md,Check upstream,Index entry,No name match
+Build index,rapidjson,https://github.com/qnx-ports/build-files/blob/main/ports/rapidjson/README.md,Check upstream,Index entry,No name match
+Build index,RetroArch,https://github.com/qnx-ports/build-files/blob/main/ports/RetroPie/RetroArch/README.md,Check upstream,Index entry,No name match
+Build index,restbed,https://github.com/qnx-ports/build-files/blob/main/ports/restbed/README.md,Check upstream,Index entry,No name match
+Build index,re2,https://github.com/qnx-ports/build-files/blob/main/ports/re2/README.md,Check upstream,Index entry,No name match
+Build index,ros2-humble,https://github.com/qnx-ports/build-files/blob/main/ports/ros2/ros2-humble/README.md,Check upstream,Index entry,No name match
+Build index,ros2-jazzy,https://github.com/qnx-ports/build-files/blob/main/ports/ros2/ros2-jazzy/README.md,Check upstream,Index entry,No name match
+Build index,rtl-sdr,https://github.com/qnx-ports/build-files/blob/main/ports/rtl-sdr/README.md,Check upstream,Index entry,No name match
+Build index,rust,https://github.com/qnx-ports/build-files/blob/main/ports/rust/README.md,Check upstream,Index entry,Security or build
+Build index,ruy,https://github.com/qnx-ports/build-files/blob/main/ports/ruy/README.md,Check upstream,Index entry,No name match
+Build index,s2n-tls,https://github.com/qnx-ports/build-files/blob/main/ports/s2n-tls/README.md,Check upstream,Index entry,Security or build
+Build index,SDL,https://github.com/qnx-ports/build-files/blob/main/ports/SDL/README.md,Check upstream,Index entry,No name match
+Build index,SDL_ttf,https://github.com/qnx-ports/build-files/blob/main/ports/SDL_ttf/README.md,Check upstream,Index entry,No name match
+Build index,sleef,https://github.com/qnx-ports/build-files/blob/main/ports/sleef/README.md,Check upstream,Index entry,No name match
+Build index,sqlite,https://github.com/qnx-ports/build-files/blob/main/ports/sqlite/README.md,Check upstream,Index entry,No name match
+Build index,sqlite_orm,https://github.com/qnx-ports/build-files/blob/main/ports/sqlite_orm/README.md,Check upstream,Index entry,No name match
+Build index,strongswan,https://github.com/qnx-ports/build-files/blob/main/ports/strongswan/README.md,Check upstream,Index entry,No name match
+Build index,sscep,https://github.com/qnx-ports/build-files/blob/main/ports/sscep/README.md,Check upstream,Index entry,No name match
+Build index,tensorflow,https://github.com/qnx-ports/build-files/blob/main/ports/tensorflow/README.md,Check upstream,Index entry,No name match
+Build index,tftp-hpa,https://github.com/qnx-ports/build-files/blob/main/ports/tftp-hpa/README.md,Check upstream,Index entry,No name match
+Build index,tinyxml2,https://github.com/qnx-ports/build-files/blob/main/ports/tinyxml2/README.md,Check upstream,Index entry,No name match
+Build index,tree,https://github.com/qnx-ports/build-files/blob/main/ports/tree/README.md,Check upstream,Index entry,No name match
+Build index,trompeloeil,https://github.com/qnx-ports/build-files/blob/main/ports/trompeloeil/README.md,Check upstream,Index entry,No name match
+Build index,vim,https://github.com/qnx-ports/build-files/blob/main/ports/vim/README.md,Check upstream,Index entry,No name match
+Build index,VLC,https://github.com/qnx-ports/build-files/blob/main/ports/vlc/README.md,Check upstream,Index entry,No name match
+Build index,vsomeip,https://github.com/qnx-ports/build-files/blob/main/ports/vsomeip/README.md,Check upstream,Index entry,No name match
+Build index,webrtc,https://github.com/qnx-ports/build-files/blob/main/ports/webrtc/README.md,Check upstream,Index entry,No name match
+Build index,weston,https://github.com/qnx-ports/build-files/blob/main/ports/weston/README.md,Check upstream,Index entry,No name match
+Build index,XNNPACK,https://github.com/qnx-ports/build-files/blob/main/ports/XNNPACK/README.md,Check upstream,Index entry,No name match
+Build index,zlib,https://github.com/qnx-ports/build-files/blob/main/ports/zlib/README.md,Check upstream,Index entry,No name match
+Build index,zstd,https://github.com/qnx-ports/build-files/blob/main/ports/zstd/README.md,Check upstream,Index entry,No name match
+GitLab,qnx/hypervisor/aosp/patches,https://gitlab.com/qnx/hypervisor/aosp/patches,Unarchived,Catalog only,Board or image
+GitLab,qnx/projects/camera-projects/rpi-camera/rpi5,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/rpi5,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/mjpeg_example,https://gitlab.com/qnx/projects/camera-projects/applications/mjpeg_example,Unarchived,Catalog only,No name match
+GitLab,qnx/hypervisor/aosp/platform_external_virtio-media,https://gitlab.com/qnx/hypervisor/aosp/platform_external_virtio-media,Unarchived,Catalog only,Board or image
+GitLab,qnx/projects/hailo-object-detection,https://gitlab.com/qnx/projects/hailo-object-detection,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/mandelbrot,https://gitlab.com/qnx/projects/mandelbrot,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera_example7_gtk_viewfinder,https://gitlab.com/qnx/projects/camera-projects/applications/camera_example7_gtk_viewfinder,Unarchived,Catalog only,No name match
+GitLab,qnx/education/event-workshops/qnx-workshop/traffic-lights,https://gitlab.com/qnx/education/event-workshops/qnx-workshop/traffic-lights,Archived,Catalog only,No name match
+GitLab,qnx/custom-target-image-builds/repo,https://gitlab.com/qnx/custom-target-image-builds/repo,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/getting-started,https://gitlab.com/qnx/hypervisor/getting-started,Unarchived,Catalog only,Board or image
+GitLab,qnx/projects/drivers/ure,https://gitlab.com/qnx/projects/drivers/ure,Unarchived,Catalog only,No name match
+GitLab,qnx/qnx-sound/gitlab-profile,https://gitlab.com/qnx/qnx-sound/gitlab-profile,Unarchived,Catalog only,No name match
+GitLab,qnx/education/event-workshops/ewna-2025/traffic-lights-full,https://gitlab.com/qnx/education/event-workshops/ewna-2025/traffic-lights-full,Archived,Catalog only,No name match
+GitLab,qnx/education/mit/ros-2-multi-imu-demo,https://gitlab.com/qnx/education/mit/ros-2-multi-imu-demo,Unarchived,Catalog only,No name match
+GitLab,qnx/education/mit/mit-object-avoidance-rover,https://gitlab.com/qnx/education/mit/mit-object-avoidance-rover,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/drivers/mtouch-fake,https://gitlab.com/qnx/projects/drivers/mtouch-fake,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/cloud-storage-examples,https://gitlab.com/qnx/projects/cloud-storage-examples,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/ros2-multi-imu-demo,https://gitlab.com/qnx/projects/ros2-multi-imu-demo,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/drivers/can-mcp2515,https://gitlab.com/qnx/projects/drivers/can-mcp2515,Unarchived,Catalog only,No name match
+GitLab,qnx/hypervisor/tools-for-qnx-hypervisor/working-with-hardware,https://gitlab.com/qnx/hypervisor/tools-for-qnx-hypervisor/working-with-hardware,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/working-with-guests/linux,https://gitlab.com/qnx/hypervisor/working-with-guests/linux,Unarchived,Catalog only,Board or image
+GitLab,qnx/projects/ai-services-rest-examples,https://gitlab.com/qnx/projects/ai-services-rest-examples,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/object-avoidance-rover,https://gitlab.com/qnx/projects/object-avoidance-rover,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/data-transfer-sample,https://gitlab.com/qnx/projects/data-transfer-sample,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera_example5_video_group,https://gitlab.com/qnx/projects/camera-projects/applications/camera_example5_video_group,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera_example4_record,https://gitlab.com/qnx/projects/camera-projects/applications/camera_example4_record,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/robot-arm/gamepad-control-with-ros2,https://gitlab.com/qnx/projects/robot-arm/gamepad-control-with-ros2,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera-dump-frame-no-screen,https://gitlab.com/qnx/projects/camera-projects/applications/camera-dump-frame-no-screen,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera-list,https://gitlab.com/qnx/projects/camera-projects/applications/camera-list,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera-dump-frame,https://gitlab.com/qnx/projects/camera-projects/applications/camera-dump-frame,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera-manual-exposure,https://gitlab.com/qnx/projects/camera-projects/applications/camera-manual-exposure,Unarchived,Catalog only,No name match
+GitLab,qnx/hypervisor/yocto/manifest,https://gitlab.com/qnx/hypervisor/yocto/manifest,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/yocto/poky,https://gitlab.com/qnx/hypervisor/yocto/poky,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/yocto/build,https://gitlab.com/qnx/hypervisor/yocto/build,Unarchived,Catalog only,Board or image
+GitLab,qnx/projects/usb-to-screen,https://gitlab.com/qnx/projects/usb-to-screen,Unarchived,Catalog only,No name match
+GitLab,qnx/hypervisor/tools-for-qnx-hypervisor/gathering-information-about-a-virtual-machine,https://gitlab.com/qnx/hypervisor/tools-for-qnx-hypervisor/gathering-information-about-a-virtual-machine,Unarchived,Catalog only,Board or image
+GitLab,qnx/projects/rainbow-hat-qnx,https://gitlab.com/qnx/projects/rainbow-hat-qnx,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/imx708,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/imx708,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/ai-camera-app,https://gitlab.com/qnx/projects/ai-camera-app,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/log_handler,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/log_handler,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/platform_broadcom,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/platform_broadcom,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/v_isp,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/v_isp,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/vcsm_interface,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/vcsm_interface,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/vchiq_interface,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/vchiq_interface,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/rpi_mbox_interface,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/rpi_mbox_interface,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/mmal,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/mmal,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/vcsm,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/vcsm,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/rpi-camera/vchiq,https://gitlab.com/qnx/projects/camera-projects/rpi-camera/vchiq,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/rpi4-debayer-example,https://gitlab.com/qnx/projects/camera-projects/applications/rpi4-debayer-example,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/rpi-isp-tuning-example,https://gitlab.com/qnx/projects/camera-projects/applications/rpi-isp-tuning-example,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera_example6_egl_viewfinder,https://gitlab.com/qnx/projects/camera-projects/applications/camera_example6_egl_viewfinder,Unarchived,Catalog only,No name match
+GitLab,qnx/custom-target-image-builds/raspberry-pi-4-qnx-8.0,https://gitlab.com/qnx/custom-target-image-builds/raspberry-pi-4-qnx-8.0,Archived,Catalog only,Board or image
+GitLab,qnx/projects/shim-demo,https://gitlab.com/qnx/projects/shim-demo,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/quake3e,https://gitlab.com/qnx/projects/quake3e,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/rpi-mailbox,https://gitlab.com/qnx/projects/rpi-mailbox,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/rpi-thermal,https://gitlab.com/qnx/projects/rpi-thermal,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/rpi-gpio,https://gitlab.com/qnx/projects/rpi-gpio,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/hid-input-demo,https://gitlab.com/qnx/projects/hid-input-demo,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/simple-terminal,https://gitlab.com/qnx/projects/simple-terminal,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/trilobot,https://gitlab.com/qnx/projects/trilobot,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/docker-mac,https://gitlab.com/qnx/projects/docker-mac,Unarchived,Catalog only,No name match
+GitLab,qnx/hypervisor/qnx-8.0-hypervisor-specific-items/working-with-time/time,https://gitlab.com/qnx/hypervisor/qnx-8.0-hypervisor-specific-items/working-with-time/time,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/qnx-8.0-hypervisor-specific-items/working-with-fdts/fdt-examples,https://gitlab.com/qnx/hypervisor/qnx-8.0-hypervisor-specific-items/working-with-fdts/fdt-examples,Unarchived,Catalog only,Board or image
+GitLab,qnx/projects/hardware-component-samples,https://gitlab.com/qnx/projects/hardware-component-samples,Unarchived,Catalog only,No name match
+GitLab,qnx/hypervisor/working-with-guests/shared-memory-device-example-for-linux-vdev-shmem,https://gitlab.com/qnx/hypervisor/working-with-guests/shared-memory-device-example-for-linux-vdev-shmem,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/tools-for-qnx-hypervisor/parse_trace,https://gitlab.com/qnx/hypervisor/tools-for-qnx-hypervisor/parse_trace,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/tools-for-qnx-hypervisor/perfetto,https://gitlab.com/qnx/hypervisor/tools-for-qnx-hypervisor/perfetto,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/platform_hardware_libhardware,https://gitlab.com/qnx/hypervisor/aosp/platform_hardware_libhardware,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/platform_hardware_interfaces,https://gitlab.com/qnx/hypervisor/aosp/platform_hardware_interfaces,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/platform_hardware_google_camera,https://gitlab.com/qnx/hypervisor/aosp/platform_hardware_google_camera,Unarchived,Catalog only,Board or image
+GitLab,qnx/sample-apps/gitlab-profile,https://gitlab.com/qnx/sample-apps/gitlab-profile,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/pytorch_classifier_example,https://gitlab.com/qnx/projects/pytorch_classifier_example,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/qnx-ros2-workspace,https://gitlab.com/qnx/projects/qnx-ros2-workspace,Unarchived,Catalog only,No name match
+GitLab,qnx/external-collaborations/gitlab-profile,https://gitlab.com/qnx/external-collaborations/gitlab-profile,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/gitlab-profile,https://gitlab.com/qnx/projects/gitlab-profile,Unarchived,Catalog only,No name match
+GitLab,qnx/quick-start-images/gitlab-profile,https://gitlab.com/qnx/quick-start-images/gitlab-profile,Unarchived,Catalog only,Board or image
+GitLab,qnx/gitlab-profile,https://gitlab.com/qnx/gitlab-profile,Unarchived,Catalog only,No name match
+GitLab,qnx/sample-apps/gles2-maze,https://gitlab.com/qnx/sample-apps/gles2-maze,Unarchived,Catalog only,No name match
+GitLab,qnx/quick-start-images/raspberry-pi-qnx-8.0-quick-start-image,https://gitlab.com/qnx/quick-start-images/raspberry-pi-qnx-8.0-quick-start-image,Unarchived,Catalog only,Board or image
+GitLab,qnx/projects/camera-projects/applications/camera_example3_viewfinder,https://gitlab.com/qnx/projects/camera-projects/applications/camera_example3_viewfinder,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera_example2_events,https://gitlab.com/qnx/projects/camera-projects/applications/camera_example2_events,Unarchived,Catalog only,No name match
+GitLab,qnx/projects/camera-projects/applications/camera_example1_callback,https://gitlab.com/qnx/projects/camera-projects/applications/camera_example1_callback,Unarchived,Catalog only,No name match
+GitLab,qnx/sample-apps/vkcube,https://gitlab.com/qnx/sample-apps/vkcube,Unarchived,Catalog only,No name match
+GitLab,qnx/ports/gitlab-profile,https://gitlab.com/qnx/ports/gitlab-profile,Unarchived,Catalog only,No name match
+GitLab,qnx/ports/build-files,https://gitlab.com/qnx/ports/build-files,Unarchived,Catalog only,Security or build
+GitLab,qnx/hypervisor/aosp/device_qnx_warbler_cuttlefish,https://gitlab.com/qnx/hypervisor/aosp/device_qnx_warbler_cuttlefish,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/virtual-device-developers-guide,https://gitlab.com/qnx/hypervisor/virtual-device-developers-guide,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/yocto/meta-qnx,https://gitlab.com/qnx/hypervisor/yocto/meta-qnx,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/yocto/build-config,https://gitlab.com/qnx/hypervisor/yocto/build-config,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/platform_packages_services_car,https://gitlab.com/qnx/hypervisor/aosp/platform_packages_services_car,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/device_qnx_warbler_ext,https://gitlab.com/qnx/hypervisor/aosp/device_qnx_warbler_ext,Archived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/kernel_common-modules_virtual-device,https://gitlab.com/qnx/hypervisor/aosp/kernel_common-modules_virtual-device,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/kernel_common,https://gitlab.com/qnx/hypervisor/aosp/kernel_common,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/platform_system_sepolicy,https://gitlab.com/qnx/hypervisor/aosp/platform_system_sepolicy,Archived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/platform_frameworks_native,https://gitlab.com/qnx/hypervisor/aosp/platform_frameworks_native,Archived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/platform_frameworks_av,https://gitlab.com/qnx/hypervisor/aosp/platform_frameworks_av,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/platform_external_v4l2_codec2,https://gitlab.com/qnx/hypervisor/aosp/platform_external_v4l2_codec2,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/device_google_trout,https://gitlab.com/qnx/hypervisor/aosp/device_google_trout,Archived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/device_google_cuttlefish,https://gitlab.com/qnx/hypervisor/aosp/device_google_cuttlefish,Unarchived,Catalog only,Board or image
+GitLab,qnx/hypervisor/aosp/device_qnx_warbler,https://gitlab.com/qnx/hypervisor/aosp/device_qnx_warbler,Unarchived,Catalog only,Board or image
+GitLab,qnx/frameworks/ros2/orocos_kdl_vendor,https://gitlab.com/qnx/frameworks/ros2/orocos_kdl_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/google_benchmark_vendor,https://gitlab.com/qnx/frameworks/ros2/google_benchmark_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/octomap_vendor,https://gitlab.com/qnx/frameworks/autowareauto/octomap_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/asio_vendor,https://gitlab.com/qnx/frameworks/autowareauto/asio_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/acado_vendor,https://gitlab.com/qnx/frameworks/autowareauto/acado_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/tvm_vendor,https://gitlab.com/qnx/frameworks/autowareauto/tvm_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/lanelet2_vendor,https://gitlab.com/qnx/frameworks/autowareauto/lanelet2_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/dev_ws,https://gitlab.com/qnx/frameworks/ros2/dev_ws,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/boost_vendor,https://gitlab.com/qnx/frameworks/autowareauto/boost_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/docker,https://gitlab.com/qnx/frameworks/autowareauto/docker,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/flann_vendor,https://gitlab.com/qnx/frameworks/autowareauto/flann_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/qhull_vendor,https://gitlab.com/qnx/frameworks/autowareauto/qhull_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/pcl_vendor,https://gitlab.com/qnx/frameworks/autowareauto/pcl_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/pugixml_vendor,https://gitlab.com/qnx/frameworks/autowareauto/pugixml_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/geographiclib_vendor,https://gitlab.com/qnx/frameworks/autowareauto/geographiclib_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/casadi_vendor,https://gitlab.com/qnx/frameworks/autowareauto/casadi_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/gmp_vendor,https://gitlab.com/qnx/frameworks/autowareauto/gmp_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/mpfr_vendor,https://gitlab.com/qnx/frameworks/autowareauto/mpfr_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/cgal_vendor,https://gitlab.com/qnx/frameworks/autowareauto/cgal_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/docs,https://gitlab.com/qnx/frameworks/autowareauto/docs,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/autowareauto/autowareauto_qnx,https://gitlab.com/qnx/frameworks/autowareauto/autowareauto_qnx,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/docs,https://gitlab.com/qnx/frameworks/ros2/docs,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/cyclonedds_vendor,https://gitlab.com/qnx/frameworks/ros2/cyclonedds_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/docker,https://gitlab.com/qnx/frameworks/ros2/docker,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/yaml_cpp_vendor,https://gitlab.com/qnx/frameworks/ros2/yaml_cpp_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/tinyxml2_vendor,https://gitlab.com/qnx/frameworks/ros2/tinyxml2_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/ros2_qnx,https://gitlab.com/qnx/frameworks/ros2/ros2_qnx,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/pybind11_vendor,https://gitlab.com/qnx/frameworks/ros2/pybind11_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/opencv_vendor,https://gitlab.com/qnx/frameworks/ros2/opencv_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/numpy_vendor,https://gitlab.com/qnx/frameworks/ros2/numpy_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/netifaces_vendor,https://gitlab.com/qnx/frameworks/ros2/netifaces_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/lxml_vendor,https://gitlab.com/qnx/frameworks/ros2/lxml_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/log4cxx_vendor,https://gitlab.com/qnx/frameworks/ros2/log4cxx_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/libxslt_vendor,https://gitlab.com/qnx/frameworks/ros2/libxslt_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/libpng16_vendor,https://gitlab.com/qnx/frameworks/ros2/libpng16_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/foonathan_memory_vendor,https://gitlab.com/qnx/frameworks/ros2/foonathan_memory_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/eigen3_vendor,https://gitlab.com/qnx/frameworks/ros2/eigen3_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/bullet3_vendor,https://gitlab.com/qnx/frameworks/ros2/bullet3_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/asio_vendor,https://gitlab.com/qnx/frameworks/ros2/asio_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/apr_vendor,https://gitlab.com/qnx/frameworks/ros2/apr_vendor,Unarchived,Catalog only,No name match
+GitLab,qnx/frameworks/ros2/apr_util_vendor,https://gitlab.com/qnx/frameworks/ros2/apr_util_vendor,Unarchived,Catalog only,No name match

@@ -1,0 +1,27 @@
+[submodule "margelo"]
+	path = tooling/upstream/margelo
+	url = https://github.com/margelo/react-native-skills.git
+
+[submodule "callstackincubator"]
+	path = tooling/upstream/callstackincubator
+	url = https://github.com/callstackincubator/agent-skills.git
+
+[submodule "software-mansion-labs"]
+	path = tooling/upstream/software-mansion-labs
+	url = https://github.com/software-mansion-labs/skills.git
+
+[submodule "expo"]
+	path = tooling/upstream/expo
+	url = https://github.com/expo/skills.git
+
+[submodule "qnx"]
+	path = tooling/upstream/qnx
+	url = https://github.com/qnx/qnx-agent-skills.git
+
+[submodule "petergyang"]
+	path = tooling/upstream/petergyang
+	url = https://github.com/petergyang/no-ai-slop.git
+
+[submodule "vercel-labs"]
+	path = tooling/upstream/vercel-labs
+	url = https://github.com/vercel-labs/agent-skills.git
